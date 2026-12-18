@@ -1,0 +1,26 @@
+person_id,name,email,person_type,department,start_date,end_date,status
+NONPROFIT-001,Allison Hill,user001@nonprofit.example,employee,IT,2024-06-02,2026-10-06,departed
+NONPROFIT-002,Noah Rhodes,user002@nonprofit.example,contractor,Finance,2025-05-22,2026-07-21,departed
+NONPROFIT-003,Angie Henderson,user003@nonprofit.example,employee,Administration,2023-08-06,2026-11-29,departed
+NONPROFIT-004,Daniel Wagner,user004@nonprofit.example,employee,IT,2024-09-26,2026-10-09,departed
+NONPROFIT-005,Cristian Santos,user005@nonprofit.example,employee,Administration,2024-11-05,2026-06-24,departed
+NONPROFIT-006,Connie Lawrence,user006@nonprofit.example,volunteer,Finance,2023-06-12,,active
+NONPROFIT-007,Abigail Shaffer,user007@nonprofit.example,intern,IT,2025-01-25,,active
+NONPROFIT-008,Gina Moore,user008@nonprofit.example,volunteer,Operations,2024-05-27,,active
+NONPROFIT-009,Gabrielle Davis,user009@nonprofit.example,contractor,Finance,2024-01-28,,active
+NONPROFIT-010,Ryan Munoz,user010@nonprofit.example,employee,IT,2023-10-31,,active
+NONPROFIT-011,Monica Herrera,user011@nonprofit.example,employee,Operations,2024-01-13,,active
+NONPROFIT-012,Jamie Arnold,user012@nonprofit.example,intern,IT,2023-05-22,,active
+NONPROFIT-013,Lisa Hensley,user013@nonprofit.example,employee,Human Resources,2025-07-09,,active
+NONPROFIT-014,Michele Williams,user014@nonprofit.example,intern,Administration,2023-12-08,,active
+NONPROFIT-015,Dylan Miller,user015@nonprofit.example,contractor,IT,2025-09-15,,active
+NONPROFIT-016,Brian Ramirez,user016@nonprofit.example,contractor,Operations,2025-07-07,,active
+NONPROFIT-017,Holly Wood,user017@nonprofit.example,contractor,IT,2023-10-31,,active
+NONPROFIT-018,Derek Zuniga,user018@nonprofit.example,intern,Human Resources,2023-12-01,,active
+NONPROFIT-019,Lisa Jackson,user019@nonprofit.example,contractor,Operations,2023-12-21,,active
+NONPROFIT-020,Carla Gray,user020@nonprofit.example,contractor,Operations,2025-07-24,,active
+NONPROFIT-021,Margaret Hawkins DDS,user021@nonprofit.example,contractor,Administration,2024-08-03,,active
+NONPROFIT-022,Patty Perez,user022@nonprofit.example,contractor,Human Resources,2023-11-01,,active
+NONPROFIT-023,Ethan Adams,user023@nonprofit.example,intern,Administration,2024-09-24,,active
+NONPROFIT-024,Tommy Walter,user024@nonprofit.example,intern,IT,2024-09-04,,active
+NONPROFIT-025,Matthew Foster,user025@nonprofit.example,employee,Operations,2023-09-18,,active

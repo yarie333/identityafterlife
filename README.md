@@ -50,14 +50,18 @@ Education Advocacy Cooperative (ChiEAC).
 | Streamlit application foundation | Complete |
 | Public cloud deployment | Complete |
 | IAM security framework research | Complete |
-| Synthetic IAM datasets | Planned |
-| Data ingestion and validation | Planned |
+| Data model and CSV templates | Complete |
+| Synthetic IAM datasets | Complete |
+| Synthetic data generation | Complete |
+| Ground-truth answer key | Complete |
+| Synthetic dataset validation | Complete |
+| Application data ingestion and validation | Planned |
 | Identity correlation engine | Planned |
 | IAM detection rules | Planned |
 | Risk scoring | Planned |
 | Interactive findings dashboard | Planned |
 | Remediation reporting | Planned |
-| Testing and validation | Planned |
+| Detection engine testing | Planned |
 
 ## Security Framework Alignment
 
@@ -71,50 +75,206 @@ cybersecurity frameworks:
 | CIS Control 6 | Access control management |
 | NIST CSF 2.0 PR.AA | Identity and access management |
 
+## Data Model
+
+IdentityAfterlife uses four structured input files
+to correlate organizational identity records with
+digital accounts and access permissions.
+
+| Input File | Purpose |
+|------------|---------|
+| roster.csv | Personnel records and employment status |
+| terminations.csv | Departure dates and offboarding status |
+| accounts.csv | Account status, authentication activity, MFA and licenses |
+| access.csv | Group memberships, roles and privileged access |
+
+Empty CSV templates are available in the
+`data/templates/` directory.
+
+## Synthetic IAM Datasets
+
+Three fictional organizations were generated using
+Python, Faker and pandas to simulate different levels
+of offboarding maturity.
+
+| Metric | Nonprofit | Tutoring | Clinic | Total |
+|--------|-----------|----------|--------|-------|
+| People | 25 | 40 | 60 | 125 |
+| Departures | 5 | 10 | 15 | 30 |
+| Digital accounts | 25 | 41 | 61 | 127 |
+| Access records | 20 | 31 | 53 | 104 |
+| Planted findings | 0 | 11 | 48 | 59 |
+| Dataset validation | Passed | Passed | Passed | Passed |
+
+### Organization Profiles
+
+- **Nonprofit:** Clean offboarding environment,
+  serving as the baseline test dataset.
+- **Tutoring organization:** Typical offboarding
+  weaknesses and incomplete access revocation.
+- **Healthcare clinic:** Severe identity lifecycle
+  weaknesses and retained privileged access.
+
+All records are synthetic and do not represent
+actual employees or organizations.
+
+## Planned Detection Rules
+
+The synthetic datasets contain deliberately planted
+security weaknesses covering eight planned IAM
+detection rules.
+
+| Rule | Security Finding | Expected Count |
+|------|------------------|----------------|
+| R1 | Active account after departure | 12 |
+| R2 | Sign-in after departure | 8 |
+| R3 | Privileged access retained | 9 |
+| R4 | Leftover memberships or licenses | 2 |
+| R5 | Orphaned account | 2 |
+| R6 | Missing MFA on a lingering account | 12 |
+| R7 | Password unchanged since departure | 12 |
+| R8 | Inactive non-employee with no end date | 2 |
+| **Total** | | **59** |
+
+The expected findings are documented in
+`data/synthetic/answer_key.csv`.
+
+This answer key will serve as the ground truth
+for evaluating detection accuracy and identifying
+false positives and false negatives during Week 3.
+
+The counts represent expected findings, not
+confirmed detection engine results. Multiple findings
+may be associated with a single account.
+
+## Data Generation and Validation
+
+The synthetic data generator uses Faker and a fixed
+random seed to support reproducible testing.
+
+The validation script checks:
+
+- Expected personnel and account counts.
+- Expected departure counts.
+- Unique personnel identifiers.
+- Unique account identifiers.
+- Valid access-to-account relationships.
+- Expected answer-key counts.
+- Coverage of all eight planned detection rules.
+- Duplicate answer-key entries.
+
+All implemented dataset validation checks passed
+across the three synthetic organizations.
+
+Detection accuracy will be evaluated separately
+during the detection engine development phase.
+
 ## Technology Stack
 
 - Python 3.11
 - Streamlit
+- pandas
+- Faker
 - Git and GitHub
 - Streamlit Community Cloud
 - Visual Studio Code
 
-Additional libraries will be introduced as the
-application's analytical capabilities are developed.
-
 ## Project Structure
 
-    identityafterlife/
-    ├── docs/
-    │   ├── iam_research.md
-    │   └── problem_statement.md
-    ├── .gitignore
-    ├── app.py
-    ├── requirements.txt
-    └── README.md
+```text
+identityafterlife/
+├── data/
+│   ├── templates/
+│   │   ├── roster.csv
+│   │   ├── terminations.csv
+│   │   ├── accounts.csv
+│   │   └── access.csv
+│   └── synthetic/
+│       ├── nonprofit/
+│       │   ├── roster.csv
+│       │   ├── terminations.csv
+│       │   ├── accounts.csv
+│       │   └── access.csv
+│       ├── tutoring/
+│       │   ├── roster.csv
+│       │   ├── terminations.csv
+│       │   ├── accounts.csv
+│       │   └── access.csv
+│       ├── clinic/
+│       │   ├── roster.csv
+│       │   ├── terminations.csv
+│       │   ├── accounts.csv
+│       │   └── access.csv
+│       └── answer_key.csv
+├── docs/
+│   ├── iam_research.md
+│   └── problem_statement.md
+├── scripts/
+│   ├── generate_data.py
+│   └── validate_data.py
+├── .gitignore
+├── app.py
+├── requirements.txt
+└── README.md
+```
 
 ## Getting Started
 
 ### Clone the repository
 
-    git clone https://github.com/yarie333/identityafterlife.git
-    cd identityafterlife
+```bash
+git clone https://github.com/yarie333/identityafterlife.git
+cd identityafterlife
+```
 
 ### Create a virtual environment
 
-    python -m venv .venv
+```bash
+python -m venv .venv
+```
 
 ### Activate the virtual environment (Windows)
 
-    .\.venv\Scripts\Activate.ps1
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
 ### Install dependencies
 
-    python -m pip install -r requirements.txt
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Generate synthetic datasets
+
+```bash
+python scripts/generate_data.py
+```
+
+This command creates the four CSV templates,
+three synthetic organization datasets and the
+ground-truth answer key.
+
+Running the generator overwrites the existing
+generated CSV files.
+
+### Validate synthetic datasets
+
+```bash
+python scripts/validate_data.py
+```
+
+Expected final output:
+
+```text
+All dataset validation checks passed.
+```
 
 ### Run the application
 
-    python -m streamlit run app.py
+```bash
+python -m streamlit run app.py
+```
 
 The application will be available locally at:
 
@@ -124,11 +284,18 @@ http://localhost:8501
 
 - [IAM Security Research](docs/iam_research.md)
 - [Project Problem Statement](docs/problem_statement.md)
+- [CSV Templates](data/templates/)
+- [Synthetic Datasets](data/synthetic/)
+- [Ground-Truth Answer Key](data/synthetic/answer_key.csv)
 
 ## Privacy and Security
 
-IdentityAfterlife will use synthetic datasets for
+IdentityAfterlife uses synthetic datasets for
 development, demonstration, and testing.
+
+Fictional account email addresses use the reserved
+`.example` domain to avoid referencing real
+organizational email systems.
 
 The application is intended for security assessment
 and educational purposes. It will not automatically
@@ -139,7 +306,7 @@ that a security incident has occurred.
 
 ## Current Development Status
 
-Week 1 — Project Foundation
+### Week 1 — Project Foundation
 
 - Development environment established.
 - GitHub repository initialized.
@@ -147,6 +314,29 @@ Week 1 — Project Foundation
 - Application deployed over HTTPS.
 - IAM security framework research documented.
 - Project problem statement established.
+
+### Week 2 — Data Model and Synthetic Data
+
+- Defined four structured IAM input schemas.
+- Created four reusable CSV templates.
+- Developed a reproducible Python data generator.
+- Generated three synthetic organizations.
+- Created 125 synthetic personnel records and
+  127 digital accounts.
+- Introduced 59 expected security findings covering
+  all eight planned detection rules.
+- Created a ground-truth answer key.
+- Developed a dataset validation script.
+- Successfully passed all implemented dataset
+  validation checks.
+
+### Week 3 — Detection Engine (Upcoming)
+
+- Implement data ingestion and identity correlation.
+- Develop eight IAM detection rules.
+- Compare detected findings against the answer key.
+- Evaluate detection accuracy, false positives
+  and false negatives.
 
 ## Author
 

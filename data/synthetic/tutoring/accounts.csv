@@ -1,0 +1,42 @@
+upn,person_id,email,system,enabled,created,last_sign_in,password_last_set,mfa_registered,license,is_service_account
+user001@tutoring.example,TUTORING-001,user001@tutoring.example,Entra ID,yes,2024-10-11,2026-12-16,2026-07-14,no,Microsoft 365,no
+user002@tutoring.example,TUTORING-002,user002@tutoring.example,Entra ID,yes,2023-03-01,2026-08-27,2026-08-27,no,Microsoft 365,no
+user003@tutoring.example,TUTORING-003,user003@tutoring.example,Entra ID,no,2024-06-23,2026-11-01,2026-11-01,yes,Microsoft 365,no
+user004@tutoring.example,TUTORING-004,user004@tutoring.example,Entra ID,no,2022-12-10,2026-09-30,2026-09-30,yes,,no
+user005@tutoring.example,TUTORING-005,user005@tutoring.example,Entra ID,no,2023-09-22,2026-09-05,2026-09-05,yes,,no
+user006@tutoring.example,TUTORING-006,user006@tutoring.example,Entra ID,no,2023-02-08,2026-08-02,2026-08-02,yes,,no
+user007@tutoring.example,TUTORING-007,user007@tutoring.example,Entra ID,no,2025-05-07,2026-10-28,2026-10-28,yes,,no
+user008@tutoring.example,TUTORING-008,user008@tutoring.example,Entra ID,no,2025-08-09,2026-08-30,2026-08-30,yes,,no
+user009@tutoring.example,TUTORING-009,user009@tutoring.example,Entra ID,no,2023-05-04,2026-07-24,2026-07-24,yes,,no
+user010@tutoring.example,TUTORING-010,user010@tutoring.example,Entra ID,no,2025-11-24,2026-11-07,2026-11-07,yes,,no
+user011@tutoring.example,TUTORING-011,user011@tutoring.example,Entra ID,yes,2025-05-03,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user012@tutoring.example,TUTORING-012,user012@tutoring.example,Entra ID,yes,2025-01-28,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user013@tutoring.example,TUTORING-013,user013@tutoring.example,Entra ID,yes,2024-06-26,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user014@tutoring.example,TUTORING-014,user014@tutoring.example,Entra ID,yes,2025-05-14,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user015@tutoring.example,TUTORING-015,user015@tutoring.example,Entra ID,yes,2024-11-05,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user016@tutoring.example,TUTORING-016,user016@tutoring.example,Entra ID,yes,2025-01-21,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user017@tutoring.example,TUTORING-017,user017@tutoring.example,Entra ID,yes,2024-02-23,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user018@tutoring.example,TUTORING-018,user018@tutoring.example,Entra ID,yes,2025-05-02,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user019@tutoring.example,TUTORING-019,user019@tutoring.example,Entra ID,yes,2024-08-14,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user020@tutoring.example,TUTORING-020,user020@tutoring.example,Entra ID,yes,2025-07-09,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user021@tutoring.example,TUTORING-021,user021@tutoring.example,Entra ID,yes,2025-07-29,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user022@tutoring.example,TUTORING-022,user022@tutoring.example,Entra ID,yes,2023-04-19,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user023@tutoring.example,TUTORING-023,user023@tutoring.example,Entra ID,yes,2023-01-02,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user024@tutoring.example,TUTORING-024,user024@tutoring.example,Entra ID,yes,2022-12-09,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user025@tutoring.example,TUTORING-025,user025@tutoring.example,Entra ID,yes,2023-09-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user026@tutoring.example,TUTORING-026,user026@tutoring.example,Entra ID,yes,2023-01-23,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user027@tutoring.example,TUTORING-027,user027@tutoring.example,Entra ID,yes,2024-07-28,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user028@tutoring.example,TUTORING-028,user028@tutoring.example,Entra ID,yes,2024-01-25,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user029@tutoring.example,TUTORING-029,user029@tutoring.example,Entra ID,yes,2022-11-09,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user030@tutoring.example,TUTORING-030,user030@tutoring.example,Entra ID,yes,2024-09-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user031@tutoring.example,TUTORING-031,user031@tutoring.example,Entra ID,yes,2025-08-19,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user032@tutoring.example,TUTORING-032,user032@tutoring.example,Entra ID,yes,2025-10-14,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user033@tutoring.example,TUTORING-033,user033@tutoring.example,Entra ID,yes,2023-01-30,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user034@tutoring.example,TUTORING-034,user034@tutoring.example,Entra ID,yes,2023-03-29,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user035@tutoring.example,TUTORING-035,user035@tutoring.example,Entra ID,yes,2025-03-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user036@tutoring.example,TUTORING-036,user036@tutoring.example,Entra ID,yes,2023-04-24,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user037@tutoring.example,TUTORING-037,user037@tutoring.example,Entra ID,yes,2025-06-07,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user038@tutoring.example,TUTORING-038,user038@tutoring.example,Entra ID,yes,2023-12-23,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user039@tutoring.example,TUTORING-039,user039@tutoring.example,Entra ID,yes,2023-05-06,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user040@tutoring.example,TUTORING-040,user040@tutoring.example,Entra ID,yes,2025-08-15,2026-08-19,2026-12-16,yes,Microsoft 365,no
+orphan@tutoring.example,,orphan@tutoring.example,Entra ID,yes,2026-05-31,2026-12-15,2026-09-08,no,Microsoft 365,no

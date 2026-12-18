@@ -1,0 +1,62 @@
+upn,person_id,email,system,enabled,created,last_sign_in,password_last_set,mfa_registered,license,is_service_account
+user001@clinic.example,CLINIC-001,user001@clinic.example,Entra ID,yes,2025-05-08,2026-12-16,2026-10-04,no,Microsoft 365,no
+user002@clinic.example,CLINIC-002,user002@clinic.example,Entra ID,yes,2022-12-15,2026-12-16,2026-08-14,no,Microsoft 365,no
+user003@clinic.example,CLINIC-003,user003@clinic.example,Entra ID,yes,2024-12-07,2026-12-16,2026-09-26,no,Microsoft 365,no
+user004@clinic.example,CLINIC-004,user004@clinic.example,Entra ID,yes,2025-07-16,2026-12-16,2026-08-15,no,Microsoft 365,no
+user005@clinic.example,CLINIC-005,user005@clinic.example,Entra ID,yes,2022-12-06,2026-12-16,2026-12-03,no,Microsoft 365,no
+user006@clinic.example,CLINIC-006,user006@clinic.example,Entra ID,yes,2025-01-11,2026-12-16,2026-08-24,no,Microsoft 365,no
+user007@clinic.example,CLINIC-007,user007@clinic.example,Entra ID,yes,2024-10-06,2026-12-16,2026-08-26,no,Microsoft 365,no
+user008@clinic.example,CLINIC-008,user008@clinic.example,Entra ID,yes,2023-11-02,2026-12-06,2026-12-06,no,Microsoft 365,no
+user009@clinic.example,CLINIC-009,user009@clinic.example,Entra ID,yes,2023-05-31,2026-09-24,2026-09-24,no,Microsoft 365,no
+user010@clinic.example,CLINIC-010,user010@clinic.example,Entra ID,yes,2023-03-27,2026-10-28,2026-10-28,no,Microsoft 365,no
+user011@clinic.example,CLINIC-011,user011@clinic.example,Entra ID,no,2024-09-28,2026-11-22,2026-11-22,yes,Microsoft 365,no
+user012@clinic.example,CLINIC-012,user012@clinic.example,Entra ID,no,2025-08-22,2026-11-24,2026-11-24,yes,,no
+user013@clinic.example,CLINIC-013,user013@clinic.example,Entra ID,no,2022-12-26,2026-10-27,2026-10-27,yes,,no
+user014@clinic.example,CLINIC-014,user014@clinic.example,Entra ID,no,2025-07-06,2026-10-20,2026-10-20,yes,,no
+user015@clinic.example,CLINIC-015,user015@clinic.example,Entra ID,no,2025-07-31,2026-10-07,2026-10-07,yes,,no
+user016@clinic.example,CLINIC-016,user016@clinic.example,Entra ID,yes,2024-07-31,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user017@clinic.example,CLINIC-017,user017@clinic.example,Entra ID,yes,2025-07-03,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user018@clinic.example,CLINIC-018,user018@clinic.example,Entra ID,yes,2023-01-12,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user019@clinic.example,CLINIC-019,user019@clinic.example,Entra ID,yes,2024-10-25,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user020@clinic.example,CLINIC-020,user020@clinic.example,Entra ID,yes,2024-06-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user021@clinic.example,CLINIC-021,user021@clinic.example,Entra ID,yes,2024-04-12,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user022@clinic.example,CLINIC-022,user022@clinic.example,Entra ID,yes,2025-07-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user023@clinic.example,CLINIC-023,user023@clinic.example,Entra ID,yes,2025-05-27,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user024@clinic.example,CLINIC-024,user024@clinic.example,Entra ID,yes,2024-10-07,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user025@clinic.example,CLINIC-025,user025@clinic.example,Entra ID,yes,2024-01-03,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user026@clinic.example,CLINIC-026,user026@clinic.example,Entra ID,yes,2023-11-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user027@clinic.example,CLINIC-027,user027@clinic.example,Entra ID,yes,2023-07-04,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user028@clinic.example,CLINIC-028,user028@clinic.example,Entra ID,yes,2022-12-30,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user029@clinic.example,CLINIC-029,user029@clinic.example,Entra ID,yes,2024-04-13,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user030@clinic.example,CLINIC-030,user030@clinic.example,Entra ID,yes,2024-06-24,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user031@clinic.example,CLINIC-031,user031@clinic.example,Entra ID,yes,2022-11-10,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user032@clinic.example,CLINIC-032,user032@clinic.example,Entra ID,yes,2024-05-19,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user033@clinic.example,CLINIC-033,user033@clinic.example,Entra ID,yes,2024-10-27,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user034@clinic.example,CLINIC-034,user034@clinic.example,Entra ID,yes,2023-03-23,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user035@clinic.example,CLINIC-035,user035@clinic.example,Entra ID,yes,2025-06-11,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user036@clinic.example,CLINIC-036,user036@clinic.example,Entra ID,yes,2025-09-18,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user037@clinic.example,CLINIC-037,user037@clinic.example,Entra ID,yes,2025-03-25,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user038@clinic.example,CLINIC-038,user038@clinic.example,Entra ID,yes,2023-06-27,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user039@clinic.example,CLINIC-039,user039@clinic.example,Entra ID,yes,2025-11-28,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user040@clinic.example,CLINIC-040,user040@clinic.example,Entra ID,yes,2025-02-15,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user041@clinic.example,CLINIC-041,user041@clinic.example,Entra ID,yes,2022-11-12,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user042@clinic.example,CLINIC-042,user042@clinic.example,Entra ID,yes,2025-03-31,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user043@clinic.example,CLINIC-043,user043@clinic.example,Entra ID,yes,2023-12-02,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user044@clinic.example,CLINIC-044,user044@clinic.example,Entra ID,yes,2024-10-13,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user045@clinic.example,CLINIC-045,user045@clinic.example,Entra ID,yes,2023-12-24,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user046@clinic.example,CLINIC-046,user046@clinic.example,Entra ID,yes,2025-02-04,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user047@clinic.example,CLINIC-047,user047@clinic.example,Entra ID,yes,2024-12-20,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user048@clinic.example,CLINIC-048,user048@clinic.example,Entra ID,yes,2024-12-15,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user049@clinic.example,CLINIC-049,user049@clinic.example,Entra ID,yes,2024-07-27,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user050@clinic.example,CLINIC-050,user050@clinic.example,Entra ID,yes,2025-05-10,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user051@clinic.example,CLINIC-051,user051@clinic.example,Entra ID,yes,2023-04-29,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user052@clinic.example,CLINIC-052,user052@clinic.example,Entra ID,yes,2023-05-20,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user053@clinic.example,CLINIC-053,user053@clinic.example,Entra ID,yes,2024-09-07,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user054@clinic.example,CLINIC-054,user054@clinic.example,Entra ID,yes,2024-11-17,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user055@clinic.example,CLINIC-055,user055@clinic.example,Entra ID,yes,2024-05-26,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user056@clinic.example,CLINIC-056,user056@clinic.example,Entra ID,yes,2023-12-29,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user057@clinic.example,CLINIC-057,user057@clinic.example,Entra ID,yes,2024-02-08,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user058@clinic.example,CLINIC-058,user058@clinic.example,Entra ID,yes,2024-07-01,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user059@clinic.example,CLINIC-059,user059@clinic.example,Entra ID,yes,2024-06-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user060@clinic.example,CLINIC-060,user060@clinic.example,Entra ID,yes,2023-07-12,2026-08-19,2026-12-16,yes,Microsoft 365,no
+orphan@clinic.example,,orphan@clinic.example,Entra ID,yes,2026-05-31,2026-12-15,2026-09-08,no,Microsoft 365,no

@@ -1,0 +1,41 @@
+person_id,name,email,person_type,department,start_date,end_date,status
+TUTORING-001,Judy Baker,user001@tutoring.example,intern,IT,2024-10-11,2026-07-15,departed
+TUTORING-002,Justin Baker,user002@tutoring.example,intern,Finance,2023-03-01,2026-08-28,departed
+TUTORING-003,Stephanie Ross,user003@tutoring.example,volunteer,Finance,2024-06-23,2026-11-02,departed
+TUTORING-004,Zachary Hicks,user004@tutoring.example,contractor,Administration,2022-12-10,2026-10-01,departed
+TUTORING-005,Anthony Rodriguez,user005@tutoring.example,volunteer,Administration,2023-09-22,2026-09-06,departed
+TUTORING-006,Rebecca Henderson,user006@tutoring.example,contractor,Finance,2023-02-08,2026-08-03,departed
+TUTORING-007,James Ferrell,user007@tutoring.example,employee,IT,2025-05-07,2026-10-29,departed
+TUTORING-008,Tricia Valencia,user008@tutoring.example,contractor,Human Resources,2025-08-09,2026-08-31,departed
+TUTORING-009,Nathan Maldonado,user009@tutoring.example,volunteer,Administration,2023-05-04,2026-07-25,departed
+TUTORING-010,Debra Davidson,user010@tutoring.example,intern,Administration,2025-11-24,2026-11-08,departed
+TUTORING-011,Jeffrey Chavez,user011@tutoring.example,intern,Operations,2025-05-03,,active
+TUTORING-012,Sherri Baker,user012@tutoring.example,intern,Human Resources,2025-01-28,,active
+TUTORING-013,Cassandra Gaines,user013@tutoring.example,volunteer,IT,2024-06-26,,active
+TUTORING-014,Elizabeth Fowler,user014@tutoring.example,contractor,Administration,2025-05-14,,active
+TUTORING-015,Brittany Farmer,user015@tutoring.example,intern,Administration,2024-11-05,,active
+TUTORING-016,Paula Moreno,user016@tutoring.example,contractor,Operations,2025-01-21,,active
+TUTORING-017,Fred Smith,user017@tutoring.example,employee,Administration,2024-02-23,,active
+TUTORING-018,Sherry Decker,user018@tutoring.example,volunteer,IT,2025-05-02,,active
+TUTORING-019,Anthony Humphrey,user019@tutoring.example,intern,Operations,2024-08-14,,active
+TUTORING-020,Angelica Tucker,user020@tutoring.example,employee,Finance,2025-07-09,,active
+TUTORING-021,Philip Cannon,user021@tutoring.example,employee,Human Resources,2025-07-29,,active
+TUTORING-022,John Pierce,user022@tutoring.example,contractor,Finance,2023-04-19,,active
+TUTORING-023,Shane Henderson,user023@tutoring.example,contractor,Operations,2023-01-02,,active
+TUTORING-024,Joshua Blair,user024@tutoring.example,volunteer,Finance,2022-12-09,,active
+TUTORING-025,Eric Carney,user025@tutoring.example,contractor,Operations,2023-09-22,,active
+TUTORING-026,Jessica Holmes,user026@tutoring.example,intern,Human Resources,2023-01-23,,active
+TUTORING-027,Danny Morgan,user027@tutoring.example,volunteer,IT,2024-07-28,,active
+TUTORING-028,Crystal Robinson,user028@tutoring.example,contractor,IT,2024-01-25,,active
+TUTORING-029,Mark Perez,user029@tutoring.example,employee,Administration,2022-11-09,,active
+TUTORING-030,Shannon Jones,user030@tutoring.example,contractor,Administration,2024-09-22,,active
+TUTORING-031,Michael Lewis,user031@tutoring.example,employee,IT,2025-08-19,,active
+TUTORING-032,Timothy Duncan,user032@tutoring.example,contractor,IT,2025-10-14,,active
+TUTORING-033,Richard Aguirre,user033@tutoring.example,intern,IT,2023-01-30,,active
+TUTORING-034,Brent Jordan,user034@tutoring.example,contractor,Operations,2023-03-29,,active
+TUTORING-035,John Daniel,user035@tutoring.example,contractor,Administration,2025-03-22,,active
+TUTORING-036,Victoria Garcia,user036@tutoring.example,volunteer,Finance,2023-04-24,,active
+TUTORING-037,Gerald Hensley,user037@tutoring.example,volunteer,Finance,2025-06-07,,active
+TUTORING-038,Connor West,user038@tutoring.example,employee,Human Resources,2023-12-23,,active
+TUTORING-039,Donald Wright,user039@tutoring.example,volunteer,Human Resources,2023-05-06,,active
+TUTORING-040,Jessica Callahan,user040@tutoring.example,contractor,IT,2025-08-15,,active

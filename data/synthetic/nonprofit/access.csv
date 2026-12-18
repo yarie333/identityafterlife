@@ -1,0 +1,21 @@
+upn,group_or_role,is_privileged
+user006@nonprofit.example,Finance Users,no
+user007@nonprofit.example,IT Users,no
+user008@nonprofit.example,Operations Users,no
+user009@nonprofit.example,Finance Users,no
+user010@nonprofit.example,IT Users,no
+user011@nonprofit.example,Operations Users,no
+user012@nonprofit.example,IT Users,no
+user013@nonprofit.example,Human Resources Users,no
+user014@nonprofit.example,Administration Users,no
+user015@nonprofit.example,IT Users,no
+user016@nonprofit.example,Operations Users,no
+user017@nonprofit.example,IT Users,no
+user018@nonprofit.example,Human Resources Users,no
+user019@nonprofit.example,Operations Users,no
+user020@nonprofit.example,Operations Users,no
+user021@nonprofit.example,Administration Users,no
+user022@nonprofit.example,Human Resources Users,no
+user023@nonprofit.example,Administration Users,no
+user024@nonprofit.example,IT Users,no
+user025@nonprofit.example,Operations Users,no

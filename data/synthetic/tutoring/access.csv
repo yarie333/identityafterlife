@@ -1,0 +1,32 @@
+upn,group_or_role,is_privileged
+user011@tutoring.example,Operations Users,no
+user012@tutoring.example,Human Resources Users,no
+user013@tutoring.example,IT Users,no
+user014@tutoring.example,Administration Users,no
+user015@tutoring.example,Administration Users,no
+user016@tutoring.example,Operations Users,no
+user017@tutoring.example,Administration Users,no
+user018@tutoring.example,IT Users,no
+user019@tutoring.example,Operations Users,no
+user020@tutoring.example,Finance Users,no
+user021@tutoring.example,Human Resources Users,no
+user022@tutoring.example,Finance Users,no
+user023@tutoring.example,Operations Users,no
+user024@tutoring.example,Finance Users,no
+user025@tutoring.example,Operations Users,no
+user026@tutoring.example,Human Resources Users,no
+user027@tutoring.example,IT Users,no
+user028@tutoring.example,IT Users,no
+user029@tutoring.example,Administration Users,no
+user030@tutoring.example,Administration Users,no
+user031@tutoring.example,IT Users,no
+user032@tutoring.example,IT Users,no
+user033@tutoring.example,IT Users,no
+user034@tutoring.example,Operations Users,no
+user035@tutoring.example,Administration Users,no
+user036@tutoring.example,Finance Users,no
+user037@tutoring.example,Finance Users,no
+user038@tutoring.example,Human Resources Users,no
+user039@tutoring.example,Human Resources Users,no
+user040@tutoring.example,IT Users,no
+user001@tutoring.example,Global Administrator,yes

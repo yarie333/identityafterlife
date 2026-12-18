@@ -1,0 +1,26 @@
+upn,person_id,email,system,enabled,created,last_sign_in,password_last_set,mfa_registered,license,is_service_account
+user001@nonprofit.example,NONPROFIT-001,user001@nonprofit.example,Entra ID,no,2024-06-02,2026-10-05,2026-10-05,yes,,no
+user002@nonprofit.example,NONPROFIT-002,user002@nonprofit.example,Entra ID,no,2025-05-22,2026-07-20,2026-07-20,yes,,no
+user003@nonprofit.example,NONPROFIT-003,user003@nonprofit.example,Entra ID,no,2023-08-06,2026-11-28,2026-11-28,yes,,no
+user004@nonprofit.example,NONPROFIT-004,user004@nonprofit.example,Entra ID,no,2024-09-26,2026-10-08,2026-10-08,yes,,no
+user005@nonprofit.example,NONPROFIT-005,user005@nonprofit.example,Entra ID,no,2024-11-05,2026-06-23,2026-06-23,yes,,no
+user006@nonprofit.example,NONPROFIT-006,user006@nonprofit.example,Entra ID,yes,2023-06-12,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user007@nonprofit.example,NONPROFIT-007,user007@nonprofit.example,Entra ID,yes,2025-01-25,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user008@nonprofit.example,NONPROFIT-008,user008@nonprofit.example,Entra ID,yes,2024-05-27,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user009@nonprofit.example,NONPROFIT-009,user009@nonprofit.example,Entra ID,yes,2024-01-28,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user010@nonprofit.example,NONPROFIT-010,user010@nonprofit.example,Entra ID,yes,2023-10-31,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user011@nonprofit.example,NONPROFIT-011,user011@nonprofit.example,Entra ID,yes,2024-01-13,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user012@nonprofit.example,NONPROFIT-012,user012@nonprofit.example,Entra ID,yes,2023-05-22,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user013@nonprofit.example,NONPROFIT-013,user013@nonprofit.example,Entra ID,yes,2025-07-09,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user014@nonprofit.example,NONPROFIT-014,user014@nonprofit.example,Entra ID,yes,2023-12-08,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user015@nonprofit.example,NONPROFIT-015,user015@nonprofit.example,Entra ID,yes,2025-09-15,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user016@nonprofit.example,NONPROFIT-016,user016@nonprofit.example,Entra ID,yes,2025-07-07,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user017@nonprofit.example,NONPROFIT-017,user017@nonprofit.example,Entra ID,yes,2023-10-31,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user018@nonprofit.example,NONPROFIT-018,user018@nonprofit.example,Entra ID,yes,2023-12-01,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user019@nonprofit.example,NONPROFIT-019,user019@nonprofit.example,Entra ID,yes,2023-12-21,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user020@nonprofit.example,NONPROFIT-020,user020@nonprofit.example,Entra ID,yes,2025-07-24,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user021@nonprofit.example,NONPROFIT-021,user021@nonprofit.example,Entra ID,yes,2024-08-03,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user022@nonprofit.example,NONPROFIT-022,user022@nonprofit.example,Entra ID,yes,2023-11-01,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user023@nonprofit.example,NONPROFIT-023,user023@nonprofit.example,Entra ID,yes,2024-09-24,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user024@nonprofit.example,NONPROFIT-024,user024@nonprofit.example,Entra ID,yes,2024-09-04,2026-12-16,2026-12-16,yes,Microsoft 365,no
+user025@nonprofit.example,NONPROFIT-025,user025@nonprofit.example,Entra ID,yes,2023-09-18,2026-12-16,2026-12-16,yes,Microsoft 365,no

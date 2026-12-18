@@ -1,0 +1,61 @@
+person_id,name,email,person_type,department,start_date,end_date,status
+CLINIC-001,Amber Kidd,user001@clinic.example,volunteer,Operations,2025-05-08,2026-10-05,departed
+CLINIC-002,Tracy House,user002@clinic.example,contractor,Finance,2022-12-15,2026-08-15,departed
+CLINIC-003,Carol Tucker,user003@clinic.example,contractor,Human Resources,2024-12-07,2026-09-27,departed
+CLINIC-004,James Brown,user004@clinic.example,volunteer,Finance,2025-07-16,2026-08-16,departed
+CLINIC-005,William Baker,user005@clinic.example,employee,IT,2022-12-06,2026-12-04,departed
+CLINIC-006,Jordan Henderson,user006@clinic.example,employee,Finance,2025-01-11,2026-08-25,departed
+CLINIC-007,Whitney Peters,user007@clinic.example,volunteer,Human Resources,2024-10-06,2026-08-27,departed
+CLINIC-008,Brittney Phillips,user008@clinic.example,employee,Finance,2023-11-02,2026-12-07,departed
+CLINIC-009,Lauren Daniels,user009@clinic.example,volunteer,Operations,2023-05-31,2026-09-25,departed
+CLINIC-010,Amy Silva,user010@clinic.example,volunteer,Administration,2023-03-27,2026-10-29,departed
+CLINIC-011,Sarah Moore,user011@clinic.example,contractor,Operations,2024-09-28,2026-11-23,departed
+CLINIC-012,Angela Lopez,user012@clinic.example,employee,Operations,2025-08-22,2026-11-25,departed
+CLINIC-013,Megan Young,user013@clinic.example,volunteer,Administration,2022-12-26,2026-10-28,departed
+CLINIC-014,Steve Sanchez,user014@clinic.example,employee,Administration,2025-07-06,2026-10-21,departed
+CLINIC-015,Lisa Barnes,user015@clinic.example,employee,Administration,2025-07-31,2026-10-08,departed
+CLINIC-016,Kelly Donovan,user016@clinic.example,volunteer,IT,2024-07-31,,active
+CLINIC-017,Mike Allen,user017@clinic.example,employee,Administration,2025-07-03,,active
+CLINIC-018,Michael Evans,user018@clinic.example,volunteer,Administration,2023-01-12,,active
+CLINIC-019,Paul Jones,user019@clinic.example,intern,Operations,2024-10-25,,active
+CLINIC-020,Zachary Ferrell,user020@clinic.example,intern,Finance,2024-06-22,,active
+CLINIC-021,Daniel Baker,user021@clinic.example,volunteer,Finance,2024-04-12,,active
+CLINIC-022,Shirley Suarez,user022@clinic.example,volunteer,Operations,2025-07-22,,active
+CLINIC-023,Christopher Bass,user023@clinic.example,employee,Human Resources,2025-05-27,,active
+CLINIC-024,Lisa Archer,user024@clinic.example,employee,Administration,2024-10-07,,active
+CLINIC-025,Aimee Montoya,user025@clinic.example,intern,Finance,2024-01-03,,active
+CLINIC-026,Matthew Mcmillan,user026@clinic.example,employee,Finance,2023-11-22,,active
+CLINIC-027,Brian Rodriguez,user027@clinic.example,intern,Finance,2023-07-04,,active
+CLINIC-028,Denise Jacobs,user028@clinic.example,intern,Administration,2022-12-30,,active
+CLINIC-029,Christina Walters,user029@clinic.example,employee,Administration,2024-04-13,,active
+CLINIC-030,John Whitehead,user030@clinic.example,employee,Finance,2024-06-24,,active
+CLINIC-031,Anna Henderson,user031@clinic.example,employee,IT,2022-11-10,,active
+CLINIC-032,Aaron Wise,user032@clinic.example,contractor,Operations,2024-05-19,,active
+CLINIC-033,Deborah Figueroa,user033@clinic.example,contractor,Operations,2024-10-27,,active
+CLINIC-034,Jessica Smith,user034@clinic.example,intern,Administration,2023-03-23,,active
+CLINIC-035,Stephen Mckee,user035@clinic.example,intern,IT,2025-06-11,,active
+CLINIC-036,Sandra Aguilar,user036@clinic.example,volunteer,Operations,2025-09-18,,active
+CLINIC-037,Cameron Parker,user037@clinic.example,employee,Operations,2025-03-25,,active
+CLINIC-038,Rebecca Valencia,user038@clinic.example,intern,Finance,2023-06-27,,active
+CLINIC-039,Christine Wright,user039@clinic.example,volunteer,Administration,2025-11-28,,active
+CLINIC-040,Richard Henson,user040@clinic.example,employee,IT,2025-02-15,,active
+CLINIC-041,Marc Moore,user041@clinic.example,employee,Operations,2022-11-12,,active
+CLINIC-042,Sharon Cherry,user042@clinic.example,contractor,Human Resources,2025-03-31,,active
+CLINIC-043,Sierra Johnson,user043@clinic.example,employee,Operations,2023-12-02,,active
+CLINIC-044,Evelyn Galvan,user044@clinic.example,employee,Operations,2024-10-13,,active
+CLINIC-045,Sharon Cochran,user045@clinic.example,contractor,IT,2023-12-24,,active
+CLINIC-046,Richard Rodriguez,user046@clinic.example,volunteer,Administration,2025-02-04,,active
+CLINIC-047,Shannon Walker,user047@clinic.example,contractor,Finance,2024-12-20,,active
+CLINIC-048,Julia Torres,user048@clinic.example,volunteer,IT,2024-12-15,,active
+CLINIC-049,Crystal Johnson,user049@clinic.example,intern,Human Resources,2024-07-27,,active
+CLINIC-050,Garrett Lin,user050@clinic.example,intern,Finance,2025-05-10,,active
+CLINIC-051,Diana May,user051@clinic.example,volunteer,IT,2023-04-29,,active
+CLINIC-052,William Herrera,user052@clinic.example,contractor,Finance,2023-05-20,,active
+CLINIC-053,Ashley Waller,user053@clinic.example,intern,Operations,2024-09-07,,active
+CLINIC-054,Victor Baker,user054@clinic.example,contractor,IT,2024-11-17,,active
+CLINIC-055,Jeffrey Chandler,user055@clinic.example,volunteer,Operations,2024-05-26,,active
+CLINIC-056,Larry Dixon,user056@clinic.example,employee,Operations,2023-12-29,,active
+CLINIC-057,Kenneth Scott,user057@clinic.example,volunteer,Administration,2024-02-08,,active
+CLINIC-058,April Frost,user058@clinic.example,employee,IT,2024-07-01,,active
+CLINIC-059,Michelle Harmon,user059@clinic.example,contractor,Administration,2024-06-22,,active
+CLINIC-060,Helen Jones,user060@clinic.example,contractor,IT,2023-07-12,,active

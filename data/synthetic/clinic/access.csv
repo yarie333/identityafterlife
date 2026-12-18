@@ -1,0 +1,54 @@
+upn,group_or_role,is_privileged
+user016@clinic.example,IT Users,no
+user017@clinic.example,Administration Users,no
+user018@clinic.example,Administration Users,no
+user019@clinic.example,Operations Users,no
+user020@clinic.example,Finance Users,no
+user021@clinic.example,Finance Users,no
+user022@clinic.example,Operations Users,no
+user023@clinic.example,Human Resources Users,no
+user024@clinic.example,Administration Users,no
+user025@clinic.example,Finance Users,no
+user026@clinic.example,Finance Users,no
+user027@clinic.example,Finance Users,no
+user028@clinic.example,Administration Users,no
+user029@clinic.example,Administration Users,no
+user030@clinic.example,Finance Users,no
+user031@clinic.example,IT Users,no
+user032@clinic.example,Operations Users,no
+user033@clinic.example,Operations Users,no
+user034@clinic.example,Administration Users,no
+user035@clinic.example,IT Users,no
+user036@clinic.example,Operations Users,no
+user037@clinic.example,Operations Users,no
+user038@clinic.example,Finance Users,no
+user039@clinic.example,Administration Users,no
+user040@clinic.example,IT Users,no
+user041@clinic.example,Operations Users,no
+user042@clinic.example,Human Resources Users,no
+user043@clinic.example,Operations Users,no
+user044@clinic.example,Operations Users,no
+user045@clinic.example,IT Users,no
+user046@clinic.example,Administration Users,no
+user047@clinic.example,Finance Users,no
+user048@clinic.example,IT Users,no
+user049@clinic.example,Human Resources Users,no
+user050@clinic.example,Finance Users,no
+user051@clinic.example,IT Users,no
+user052@clinic.example,Finance Users,no
+user053@clinic.example,Operations Users,no
+user054@clinic.example,IT Users,no
+user055@clinic.example,Operations Users,no
+user056@clinic.example,Operations Users,no
+user057@clinic.example,Administration Users,no
+user058@clinic.example,IT Users,no
+user059@clinic.example,Administration Users,no
+user060@clinic.example,IT Users,no
+user001@clinic.example,Global Administrator,yes
+user002@clinic.example,Global Administrator,yes
+user003@clinic.example,Global Administrator,yes
+user004@clinic.example,Global Administrator,yes
+user005@clinic.example,Global Administrator,yes
+user006@clinic.example,Global Administrator,yes
+user007@clinic.example,Global Administrator,yes
+user008@clinic.example,Global Administrator,yes

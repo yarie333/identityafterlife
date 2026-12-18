@@ -1,0 +1,60 @@
+organization,rule_id,upn,description
+tutoring,R1,user001@tutoring.example,Account remains enabled after departure
+tutoring,R6,user001@tutoring.example,Lingering account has no MFA
+tutoring,R7,user001@tutoring.example,Password unchanged since departure
+tutoring,R1,user002@tutoring.example,Account remains enabled after departure
+tutoring,R6,user002@tutoring.example,Lingering account has no MFA
+tutoring,R7,user002@tutoring.example,Password unchanged since departure
+tutoring,R2,user001@tutoring.example,Sign-in recorded after departure
+tutoring,R3,user001@tutoring.example,Departed user retains administrator role
+tutoring,R4,user003@tutoring.example,Disabled account retains paid license
+tutoring,R5,orphan@tutoring.example,Account has no matching roster identity
+tutoring,R8,user040@tutoring.example,Inactive contractor has no end date
+clinic,R1,user001@clinic.example,Account remains enabled after departure
+clinic,R6,user001@clinic.example,Lingering account has no MFA
+clinic,R7,user001@clinic.example,Password unchanged since departure
+clinic,R1,user002@clinic.example,Account remains enabled after departure
+clinic,R6,user002@clinic.example,Lingering account has no MFA
+clinic,R7,user002@clinic.example,Password unchanged since departure
+clinic,R1,user003@clinic.example,Account remains enabled after departure
+clinic,R6,user003@clinic.example,Lingering account has no MFA
+clinic,R7,user003@clinic.example,Password unchanged since departure
+clinic,R1,user004@clinic.example,Account remains enabled after departure
+clinic,R6,user004@clinic.example,Lingering account has no MFA
+clinic,R7,user004@clinic.example,Password unchanged since departure
+clinic,R1,user005@clinic.example,Account remains enabled after departure
+clinic,R6,user005@clinic.example,Lingering account has no MFA
+clinic,R7,user005@clinic.example,Password unchanged since departure
+clinic,R1,user006@clinic.example,Account remains enabled after departure
+clinic,R6,user006@clinic.example,Lingering account has no MFA
+clinic,R7,user006@clinic.example,Password unchanged since departure
+clinic,R1,user007@clinic.example,Account remains enabled after departure
+clinic,R6,user007@clinic.example,Lingering account has no MFA
+clinic,R7,user007@clinic.example,Password unchanged since departure
+clinic,R1,user008@clinic.example,Account remains enabled after departure
+clinic,R6,user008@clinic.example,Lingering account has no MFA
+clinic,R7,user008@clinic.example,Password unchanged since departure
+clinic,R1,user009@clinic.example,Account remains enabled after departure
+clinic,R6,user009@clinic.example,Lingering account has no MFA
+clinic,R7,user009@clinic.example,Password unchanged since departure
+clinic,R1,user010@clinic.example,Account remains enabled after departure
+clinic,R6,user010@clinic.example,Lingering account has no MFA
+clinic,R7,user010@clinic.example,Password unchanged since departure
+clinic,R2,user001@clinic.example,Sign-in recorded after departure
+clinic,R2,user002@clinic.example,Sign-in recorded after departure
+clinic,R2,user003@clinic.example,Sign-in recorded after departure
+clinic,R2,user004@clinic.example,Sign-in recorded after departure
+clinic,R2,user005@clinic.example,Sign-in recorded after departure
+clinic,R2,user006@clinic.example,Sign-in recorded after departure
+clinic,R2,user007@clinic.example,Sign-in recorded after departure
+clinic,R3,user001@clinic.example,Departed user retains administrator role
+clinic,R3,user002@clinic.example,Departed user retains administrator role
+clinic,R3,user003@clinic.example,Departed user retains administrator role
+clinic,R3,user004@clinic.example,Departed user retains administrator role
+clinic,R3,user005@clinic.example,Departed user retains administrator role
+clinic,R3,user006@clinic.example,Departed user retains administrator role
+clinic,R3,user007@clinic.example,Departed user retains administrator role
+clinic,R3,user008@clinic.example,Departed user retains administrator role
+clinic,R4,user011@clinic.example,Disabled account retains paid license
+clinic,R5,orphan@clinic.example,Account has no matching roster identity
+clinic,R8,user060@clinic.example,Inactive contractor has no end date
