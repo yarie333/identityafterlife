@@ -353,3 +353,62 @@ GitHub: https://github.com/yarie333
 - [CIS Control 5](https://www.cisecurity.org/controls/account-management)
 - [CIS Control 6](https://www.cisecurity.org/controls/access-control-management)
 - [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29)
+
+
+## Week 3 — Identity Detection Engine
+
+The Week 3 milestone focused on developing and testing the core identity security detection engine. The engine compares organizational roster, termination, account and access records to identify weaknesses associated with incomplete offboarding and unmanaged identities.
+
+### Implemented Features
+
+- CSV ingestion for all four organizational datasets.
+- Data normalization for dates, Boolean values and account identifiers.
+- Identity correlation using person ID with email-based fallback.
+- Identity enrichment using termination records and assigned access privileges.
+- Eight rule-based identity security detections.
+- Data quality warnings for invalid values, duplicate identifiers and conflicting departure dates.
+- Automated benchmark and edge-case testing.
+
+### Detection Rules
+
+| Rule | Description |
+|---|---|
+| R1 | Account remains enabled after departure |
+| R2 | Sign-in recorded after departure |
+| R3 | Privileged access retained after departure |
+| R4 | Disabled account retains memberships or paid licenses |
+| R5 | Orphaned account |
+| R6 | Lingering account without registered MFA |
+| R7 | Lingering account with password unchanged since departure |
+| R8 | Inactive contractor, intern or volunteer without an end date |
+
+### Detection Benchmark Results
+
+| Organization | Expected | Detected | False Positives | False Negatives |
+|---|---:|---:|---:|---:|
+| Nonprofit | 0 | 0 | 0 | 0 |
+| Tutoring | 11 | 11 | 0 | 0 |
+| Clinic | 48 | 48 | 0 | 0 |
+| Total | 59 | 59 | 0 | 0 |
+
+- Precision: 100%
+- Recall: 100%
+- Edge-case tests: 8/8 passed
+- Final regression test: Passed
+
+### Running the Tests
+
+```bash
+python scripts/test_detection.py
+python scripts/test_edge_cases.py
+```
+
+### Current Limitations
+
+The detection engine has been evaluated using synthetic organizational datasets. The benchmark results do not establish equivalent performance on real-world identity data.
+
+Data quality validation currently reports warnings separately from security findings. Additional validation, configurable license classification and application integration will be addressed as the project develops.
+
+### Next Milestone
+
+Week 4 will focus on implementing the identity risk scoring methodology and prioritizing findings according to their security impact.
